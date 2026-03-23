@@ -59,7 +59,7 @@ def update(sno):
     return render_template('update.html',todo=todo)
     
 
-if __name__=="__main__":
+if __name__=="main":
     # app.run(debug=True)
     #if you want to run this on port=8000 intead of 5000 then
     with app.app_context():
